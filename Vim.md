@@ -1,50 +1,54 @@
 # Vim 常用快捷键
 基本操作(会这个基本就可以使用Vim了)
-
-    ``i`` 进入Insert模式，ESC退回Normal模式。
-    x 删除当前字符
-    :wq 保存并退出
-    dd 剪切当前行
-    yy 复制当前行
-    p 粘贴
-    u 回退操作
+* `i` 进入Insert模式，ESC退回Normal模式。
+* `x` 删除当前字符
+* `:wq` 保存并退出
+* `dd` 剪切当前行
+* `yy` 复制当前行
+* `p` 粘贴
+* `u` 回退操作
 
 加强操作(只是为了更方便)
 
 插入：
 
-    a 在当前光标后面插入
-    o 在下一行插入
-    O 大写o，在上一行插入
-    cw 删除当前word, 并插入
+* `a` 在当前光标后面插入
+* `o` 在下一行插入
+* `O` 大写o，在上一行插入
+* `cw` 删除当前word, 并插入
 
 快速移动光标：
 
-    0 移动到行头
+* `0` 移动到行头
 
-    ^ 移动到行头第一个word
+* `^` 移动到行头第一个word
 
-    $ 移动到行尾
+* `$` 移动到行尾
 
-    w 按照word头进行移动
+* `w` 按照word头进行移动
 
-    e 按照word尾进行移动
+* `e` 按照word尾进行移动
 
-    :+行数 移动到该行
+* `:+行数` 移动到该行
 
-    gg 移动到首行
+* `gg` 移动到首行
 
-    G(Shift+g) 移动到最后一行
+* `G(Shift+g)` 移动到最后一行
 
 搜索：
 
-    \+搜索的内容
+* `\+搜索的内容`
 
 存储打开操作：
 
-    :e+文件名 打开文件
-    :w 保存
-    :q! 强制退出
-    :saveas 另存为
-    :bn 切换到下一个打开的文件
+* `:e+文件名` 打开文件
+* `:w` 保存
+* `:q!` 强制退出
+* `:saveas` 另存为
+* `:bn` 切换到下一个打开的文件
 # Vim 常用配置
+```let s:clang_library_path='/Library/Developer/CommandLineTools/usr/lib'
+if isdirectory(s:clang_library_path)
+    let g:clang_library_path=s:clang_library_path
+endif
+
