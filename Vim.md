@@ -1,4 +1,4 @@
-Vim 常用快捷键
+# Vim 常用快捷键
 基本操作(会这个基本就可以使用Vim了)
 
     i 进入Insert模式，ESC退回Normal模式。
