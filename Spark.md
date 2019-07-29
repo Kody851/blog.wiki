@@ -10,5 +10,5 @@
 value为List:
 `reduceByKey((x, y) => x++y)`  
 value为Set:
-`reduceByKey(_|_) //或`
+`reduceByKey(_|_) //或`  
 [reduceByKey应用举例](https://www.jianshu.com/p/af175e66ce99)
