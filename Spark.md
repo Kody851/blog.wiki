@@ -4,10 +4,11 @@
 查看进程号：application_1562328477718_193995
 `yarn application -kill application_1562328477718_193995`
 ## RDD
-reduceByKey
+### reduceByKey
 对于a的形式（key,value）,value为数字时：
 `reduceByKey((x,y) => x+y)  或reduceByKey(_+_)`  
 value为List:
 `reduceByKey((x, y) => x++y)`  
 value为Set:
 `reduceByKey(_|_) //或`
+[reduceByKey应用举例](https://www.jianshu.com/p/af175e66ce99)
