@@ -8,3 +8,4 @@ select * from ad_algo_new.zyb_ad_imp_action_daily where dt=20190728 and ord=1 li
 ```shell
 select ord from ad_algo_new.zyb_ad_imp_action_daily where dt=20190728 limit 2
 ```
+[hive 表的常用操作](https://blog.51cto.com/flyfish225/2097253)
