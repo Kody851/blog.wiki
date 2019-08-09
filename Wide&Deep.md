@@ -30,4 +30,15 @@ Wide模型如上图中的左侧的图所示，实际上，Wide模型就是一个
 $$
 y=w^Tx+b
 $$
+### 2.4、Wide & Deep模型的联合训练（joint training）
 
+联合训练是指同时训练Wide模型和Deep模型，并将两个模型的结果的加权和作为最终的预测结果：
+$$
+P(Y=1∣x)=σ(wTwide[x,ϕ(x)]+wTdeepa(lf)+b)
+$$
+![1565339736748](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\1565339736748.png)
+
+训练的方法：
+
+- Wide模型：FTRL
+- Deep模型：AdaGrad
