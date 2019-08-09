@@ -44,11 +44,11 @@ $$
 
 Deep模型如上图中的右侧的图所示，实际上，Deep模型是一个前馈神经网络。深度神经网络模型通常需要的输入是连续的稠密特征，对于稀疏，高维的类别特征，通常首先将其转换为低维的向量，这个过程也成为embedding。
 
-```
-在训练的时候，首先随机初始化embedding向量，并在模型的训练过程中逐渐修改该向量的值，即将向量作为参数参与模型的训练。
-```
 
-隐含层的计算方法为：a^(l+1)^=f(W^(l)^a^(l)^+b^(l)^)。其中，f称为激活函数，如ReLU。
+在训练的时候，首先随机初始化embedding向量，并在模型的训练过程中逐渐修改该向量的值，即将向量作为参数参与模型的训练。
+
+
+隐含层的计算方法为：$$a^(l+1)^=f(W^(l)^a^(l)^+b^(l)^)$$。其中，f称为激活函数，如ReLU。
 
 ### 2.4、Wide & Deep模型的联合训练（joint training）
 
@@ -61,9 +61,5 @@ Deep模型如上图中的右侧的图所示，实际上，Deep模型是一个前
 - Wide模型：FTRL
 
 - Deep模型：AdaGrad
-
-  
-
-  
 
   ![img](https://upload-images.jianshu.io/upload_images/1500965-13fa11d119bb20b7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1000)
