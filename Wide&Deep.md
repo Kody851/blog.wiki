@@ -30,7 +30,6 @@ y=w^Tx+b
 $$
 其中，特征
 
-
 $$
 x=[x_1,x_2,...,x_d]
 $$
@@ -38,13 +37,9 @@ $$
 $$
 w=[w_1,w_2,...,w_d]
 $$
-为模型的参数。最终在*y*的基础上增加Sigmoid函数作为最终的输出。
+为模型的参数。最终在*y*的基础上增加Sigmoid函数作为最终的输出。  
 wide部分就是LR，LR的输入特征包括了原始特征和交叉特征；
  交叉特征的定义：
-
-
-
-
 
 ![img](https://upload-images.jianshu.io/upload_images/1500965-d30ec9dbe4829fbe.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/586)
 ## 2.3、Deep模型
@@ -70,3 +65,7 @@ Deep模型如上图中的右侧的图所示，实际上，Deep模型是一个前
 - Deep模型：AdaGrad
 
   ![img](https://upload-images.jianshu.io/upload_images/1500965-13fa11d119bb20b7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1000)
+
+参考资料：
+[简单易学的深度学习算法——Wide & Deep Learning](https://blog.csdn.net/google19890102/article/details/78171283)  
+[Wide & Deep](https://www.jianshu.com/p/dbaf2d9d8c94)
