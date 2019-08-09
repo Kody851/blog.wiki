@@ -34,9 +34,9 @@ $$
 
 联合训练是指同时训练Wide模型和Deep模型，并将两个模型的结果的加权和作为最终的预测结果：
 $$
-P(Y=1∣x)=σ(wTwide[x,ϕ(x)]+wTdeepa(lf)+b)
+P(Y=1∣x)=σ(w^T_wide[x,ϕ(x)]+w^T_deepa^(l_f)+b)
 $$
-![1565339736748](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\1565339736748.png)
+
 
 训练的方法：
 
