@@ -66,7 +66,7 @@ Deep模型如上图中的右侧的图所示，实际上，Deep模型是一个前
 
   ![img](https://upload-images.jianshu.io/upload_images/1500965-13fa11d119bb20b7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1000)
 
-**总之，Wide&Deep是带交叉特征的LR与带Embedding的DNN联合训练的模型，以期望权衡两者的“记忆”与“泛化”能力。**
+**总之，Wide&Deep是带交叉特征的LR与带Embedding的DNN联合训练的模型，以期望权衡两者的“记忆”与“泛化”能力。**  
 参考资料：  
 [简单易学的深度学习算法——Wide & Deep Learning](https://blog.csdn.net/google19890102/article/details/78171283)  
 [Wide & Deep](https://www.jianshu.com/p/dbaf2d9d8c94)
