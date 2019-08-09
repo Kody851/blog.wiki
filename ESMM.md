@@ -36,7 +36,9 @@
 
 ​        如上图，对于input的构造，CVR和CTR都使用了user跟item的feature，这些features是高纬度的，比如构造user id  feature时用的one-hot,用户量大的话维度也很大的。这种情况一般都是利用embedding把高维特征映射到低维特征上。其实CVR  task和CTR task可以共享这个embedding table，这种共享机制就可以让CVR  task在未点击的曝光的数据上进行学习了，这样也缓解了DS问题。
 
-**这样一来，似乎pCVR也是在全空间建模的，这样似乎不满足公式（1）的条件概率定义了？**
+**这样一来，似乎pCVR也是在全空间建模的，这样似乎不满足公式（1）的条件概率定义了？？？**
+***
+
 
 ### 模型其他
 ### - Field-wise Pooling Layer 
