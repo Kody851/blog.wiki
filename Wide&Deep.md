@@ -70,4 +70,5 @@ Deep模型如上图中的右侧的图所示，实际上，Deep模型是一个前
 
 参考资料：  
 [简单易学的深度学习算法——Wide & Deep Learning](https://blog.csdn.net/google19890102/article/details/78171283)  
-[Wide & Deep](https://www.jianshu.com/p/dbaf2d9d8c94)
+[Wide & Deep](https://www.jianshu.com/p/dbaf2d9d8c94)  
+[《Wide & Deep Learning for Recommender Systems》论文笔记](https://blog.csdn.net/guozhenqiang19921021/article/details/80871641)
