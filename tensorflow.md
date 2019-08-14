@@ -66,3 +66,21 @@ __init__(
     name='AdamW'
 )
 ```
+## ckpt
+
+```shell
+python3 /home/homework/anaconda3/lib/python3.6/site-packages/tensorboard/main.py --logdir=/home/homework/qinyaqiong/ad_imp_rank/data/wnd_v7_08121100_push/tmp/log
+输出：TensorBoard 1.12.2 at http://rdqa-rd-test178.bjcq.zybang.com:6006
+挂代理访问tensorboard
+```
+载入ckpt，生成Log供tensorboard使用
+```python
+import tensorflow as tf
+saver = tf.train.import_meta_graph("model.ckpt-5256.meta")
+with tf.Session() as sess:
+    saver.restore(sess, "model.ckpt-5256")
+    #print (sess.run("dnn/hiddenlayer_0/bias/Adam"))
+    #writer = tf.train.SummaryWriter("log",tf.get_default_graph())
+    writer = tf.summary.FileWriter("log",tf.get_default_graph())
+    writer.close()
+```
