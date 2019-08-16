@@ -1,5 +1,6 @@
 `saved_model_cli show --dir 1565937179 --all`
- The given SavedModel SignatureDef contains the following output(s):
+``` 
+The given SavedModel SignatureDef contains the following output(s):
     outputs['all_class_ids'] tensor_info:
         dtype: DT_INT32
         shape: (-1, 2)
@@ -29,3 +30,4 @@
         shape: (-1, 2)
         name: head/predictions/probabilities:0
   Method name is: tensorflow/serving/predict
+```
