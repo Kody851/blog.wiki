@@ -84,3 +84,6 @@ with tf.Session() as sess:
     writer = tf.summary.FileWriter("log",tf.get_default_graph())
     writer.close()
 ```
+```python
+summaryWriter = tf.summary.FileWriter('log/', graph)
+```
