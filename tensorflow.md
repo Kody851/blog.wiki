@@ -87,3 +87,4 @@ with tf.Session() as sess:
 ```python
 summaryWriter = tf.summary.FileWriter('log/', graph)
 ```
+[Tensorflow中的图（tf.Graph）和会话（tf.Session）](http://looop.cn/?p=3365)  
