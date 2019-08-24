@@ -6,6 +6,10 @@ awk 'END{print NR}'
 ```shell
 awk '{count++} END { print count}'
 ```
+限制行数
+```shell
+awk 'NR < 101{print NR,$0}' file
+```
 END使得在最后操作，否则每行都会输出。
 ```shell
 cat a.txt |awk -F ',' '{if($2<100)count++}END{print count}'
