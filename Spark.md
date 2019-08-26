@@ -12,3 +12,14 @@ value为List:
 value为Set:
 `reduceByKey(_|_) //或`  
 [reduceByKey应用举例](https://www.jianshu.com/p/af175e66ce99)
+### collectAsMap()
+```scala
+scala> val data = sc.parallelize(List((1, "www"), (1, "iteblog"), (1, "com"), 
+　　　　(2, "bbs"), (2, "iteblog"), (2, "com"), (3, "good")))
+data: org.apache.spark.rdd.RDD[(Int, String)] =
+　　　　ParallelCollectionRDD[26] at parallelize at <console>:12
+ 
+scala> data.collectAsMap
+res28: scala.collection.Map[Int,String] = Map(2 -> com, 1 -> com, 3 -> good)
+```
+如果RDD中同一个Key中存在多个Value，那么后面的Value将会把前面的Value覆盖，最终得到的结果就是Key唯一，而且对应一个Value。
