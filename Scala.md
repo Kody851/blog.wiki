@@ -15,3 +15,8 @@ b.toList //再变回List
 * ### 列表内元素之和
 ```scala
 a.sum
+## 切片
+从第3到末尾的slice
+```scala
+items.slice(3,items.length).mkString("\t")
+```
