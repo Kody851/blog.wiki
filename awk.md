@@ -33,3 +33,11 @@ cat weight | sort -k2 -g | awk -F '\t' '{if($2<1) print $1,$2}'
 cat weight | grep "abc" | awk -F '\t' '{print $1}'
 ```
 搜寻含有"abc"的行，输出这些行的第一列。
+# 小数运算
+```shell
+a=0.123
+b=0.456
+c=`awk -v x=$a -v y=$b 'BEGIN{printf "%.7f\n",x*y}'`
+echo $c
+#0.0560880
+```
