@@ -20,3 +20,17 @@ a.sum
 ```scala
 items.slice(3,items.length).mkString("\t")
 ```
+### break语句
+```scala
+import scala.util.control._
+... ...
+val loop = new Breaks;
+      loop.breakable {
+         for( a <- numList){
+            println( "Value of a: " + a );
+            if( a == 4 ){
+               loop.break;
+            }
+         }
+      }
+```
